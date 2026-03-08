@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Mundo</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="shortcut icon" href="img/GS-logo.png" type="image/x-icon" />
+
+</head>
+
+<body>
+
+    <header>
+        <h1>🌎 Explore Mundo</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Destinos</a>
+            <a href="#">Pacotes</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <h2>Descubra lugares incríveis</h2>
+        <p>Planeje sua próxima aventura</p>
+
+        <button>Explorar</button>
+
+    </section>
+
+    <!-- DESTINOS -->
+
+    <section class="destinos">
+
+        <h2>Destinos Populares</h2>
+
+        <div class="cards">
+
+            <div class="card" data-lat="48.8566" data-lng="2.3522">
+                <div class="card-img">
+                    <img src="img/paris.webp" alt="Paris">
+                </div>
+
+                <div class="card-info">
+                    <h3>Paris</h3>
+                    <p>Cidade do amor e da Torre Eiffel.</p>
+                </div>
+            </div>
+
+            <div class="card" data-lat="-0.1276" data-lng="73.4815">
+                <div class="card-img">
+                    <img src="img/maldivas.jpg" alt="Maldivas">
+                </div>
+
+                <div class="card-info">
+                    <h3>Maldivas</h3>
+                    <p>Paraíso tropical com águas cristalinas.</p>
+                </div>
+            </div>
+
+            <div class="card" data-lat="35.6762" data-lng="139.6503">
+                <div class="card-img">
+                    <img src="img/tokyo.jpg" alt="Tokyo">
+                </div>
+
+                <div class="card-info">
+                    <h3>Tokyo</h3>
+                    <p>Cidade moderna cheia de tecnologia.</p>
+                </div>
+            </div>
+
+            <div class="card" data-lat="40.7128" data-lng="-74.0060">
+                <div class="card-img">
+                    <img src="img/nova york.jpg" alt="Nova York">
+                </div>
+
+                <div class="card-info">
+                    <h3>Nova York</h3>
+                    <p>Cidade que nunca dorme.</p>
+                </div>
+            </div>
+
+            <div class="card" data-lat="-22.9068" data-lng="-43.1729">
+                <div class="card-img">
+                    <img src="img/rio de janeiro.jpg" alt="Rio de Janeiro">
+                </div>
+
+                <div class="card-info">
+                    <h3>Rio de Janeiro</h3>
+                    <p>Cidade maravilhosa.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MAPA -->
+
+    <section class="mapa">
+
+        <h2>Explore no mapa</h2>
+
+        <div id="map"></div>
+
+    </section>
+
+    <footer>
+
+        <p>© 2026 Explore Mundo - Todos os direitos reservados</p>
+
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

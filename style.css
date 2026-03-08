@@ -1,0 +1,292 @@
+/* =========================
+VARIAVEIS
+========================= */
+
+:root {
+  --cor-primaria: #0a2540;
+  --cor-secundaria: #ff7a00;
+  --cor-bg: #f8fafc;
+  --cor-texto: #333;
+  --sombra: 0 10px 25px rgba(0, 0, 0, 0.1);
+  --sombra-hover: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* =========================
+RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--cor-bg);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+/* =========================
+HEADER
+========================= */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: rgba(10, 37, 64, 0.95);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+  position: relative;
+}
+
+/* underline animado */
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: var(--cor-secundaria);
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* =========================
+HERO
+========================= */
+
+.hero {
+  height: 80vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  color: white;
+  padding: 20px;
+
+  animation: fadeHero 1.5s ease;
+}
+
+@keyframes fadeHero {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* botão */
+
+.hero button {
+  padding: 14px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 50px;
+  background: var(--cor-secundaria);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #ff5400;
+  transform: scale(1.07);
+  box-shadow: 0 10px 25px rgba(255, 122, 0, 0.4);
+}
+
+/* =========================
+DESTINOS
+========================= */
+
+.destinos {
+  padding: 80px 10%;
+  text-align: center;
+  background: white;
+}
+
+.destinos h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* =========================
+CARDS
+========================= */
+
+.cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 260px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--sombra);
+  transition: 0.4s;
+  cursor: pointer;
+  position: relative;
+}
+
+/* imagem */
+
+.card-img {
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: 0.6s;
+}
+
+/* info */
+
+.card-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.card-info h3 {
+  font-size: 20px;
+}
+
+.card-info p {
+  font-size: 14px;
+  color: #666;
+  margin-top: 5px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.4s;
+}
+
+/* hover */
+
+.card:hover {
+  transform: translateY(-12px);
+  box-shadow: var(--sombra-hover);
+}
+
+.card:hover img {
+  transform: scale(1.12);
+}
+
+.card:hover .card-info p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================
+MAPA
+========================= */
+
+.mapa {
+  padding: 80px 10%;
+  text-align: center;
+  background: #f0f4f8;
+}
+
+.mapa h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+#map {
+  height: 500px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: var(--sombra-hover);
+}
+
+/* =========================
+FOOTER
+========================= */
+
+footer {
+  background: var(--cor-primaria);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* =========================
+RESPONSIVO
+========================= */
+
+@media (max-width: 900px) {
+  .hero h2 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    margin: 0 10px;
+  }
+}
